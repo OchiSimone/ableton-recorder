@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+RecAbletonBar.app/
+dist/
+vendor/
+Vendor/
+.DS_Store

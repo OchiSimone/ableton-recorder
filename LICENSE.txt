@@ -1,0 +1,29 @@
+ableton recorder
+copyright (c) 2026 simon corbalan — ochiisimone@gmail.com
+
+independent open-source tool, not affiliated with ableton ag.
+
+this program is free software: you can redistribute it and/or modify
+it under the terms of the gnu general public license as published by
+the free software foundation, either version 3 of the license, or
+(at your option) any later version.
+
+this program is distributed in the hope that it will be useful,
+but without any warranty; without even the implied warranty of
+merchantability or fitness for a particular purpose. see the
+gnu general public license for more details:
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+------------------------------------------------------------------------
+third-party components
+------------------------------------------------------------------------
+
+1. ableton link (Link-4.1.1 / abl_link)
+   copyright ableton ag, berlin.
+   licensed under the gnu general public license v2 or later (gplv2+).
+   source: https://github.com/Ableton/link
+
+2. ffmpeg & ffprobe (static arm64 macos builds)
+   copyright the ffmpeg developers.
+   licensed under the gnu general public license v3 (gplv3) / lgpl.
+   source: https://ffmpeg.org
